@@ -1594,5 +1594,12 @@
     "generated_at": "2026-11-28T10:00:00+00:00",
     "concept": "northstar",
     "path": "sites/2026-11-28T10-00Z-northstar/"
+  },
+  {
+    "edition": 229,
+    "slot": 99771,
+    "generated_at": "2026-11-28T15:00:00+00:00",
+    "concept": "form-studio",
+    "path": "sites/2026-11-28T15-00Z-form-studio/"
   }
 ]
