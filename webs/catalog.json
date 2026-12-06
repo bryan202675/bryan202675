@@ -1853,5 +1853,19 @@
     "generated_at": "2026-12-06T03:00:00+00:00",
     "concept": "common-table",
     "path": "sites/2026-12-06T03-00Z-common-table/"
+  },
+  {
+    "edition": 266,
+    "slot": 99808,
+    "generated_at": "2026-12-06T08:00:00+00:00",
+    "concept": "fieldwork",
+    "path": "sites/2026-12-06T08-00Z-fieldwork/"
+  },
+  {
+    "edition": 267,
+    "slot": 99809,
+    "generated_at": "2026-12-06T13:00:00+00:00",
+    "concept": "meridian",
+    "path": "sites/2026-12-06T13-00Z-meridian/"
   }
 ]
