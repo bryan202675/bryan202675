@@ -1937,5 +1937,19 @@
     "generated_at": "2026-12-08T15:00:00+00:00",
     "concept": "meridian",
     "path": "sites/2026-12-08T15-00Z-meridian/"
+  },
+  {
+    "edition": 278,
+    "slot": 99820,
+    "generated_at": "2026-12-08T20:00:00+00:00",
+    "concept": "northstar",
+    "path": "sites/2026-12-08T20-00Z-northstar/"
+  },
+  {
+    "edition": 279,
+    "slot": 99821,
+    "generated_at": "2026-12-09T01:00:00+00:00",
+    "concept": "form-studio",
+    "path": "sites/2026-12-09T01-00Z-form-studio/"
   }
 ]
