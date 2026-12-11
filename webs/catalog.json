@@ -2014,5 +2014,26 @@
     "generated_at": "2026-12-10T22:00:00+00:00",
     "concept": "northstar",
     "path": "sites/2026-12-10T22-00Z-northstar/"
+  },
+  {
+    "edition": 289,
+    "slot": 99831,
+    "generated_at": "2026-12-11T03:00:00+00:00",
+    "concept": "form-studio",
+    "path": "sites/2026-12-11T03-00Z-form-studio/"
+  },
+  {
+    "edition": 290,
+    "slot": 99832,
+    "generated_at": "2026-12-11T08:00:00+00:00",
+    "concept": "common-table",
+    "path": "sites/2026-12-11T08-00Z-common-table/"
+  },
+  {
+    "edition": 291,
+    "slot": 99833,
+    "generated_at": "2026-12-11T13:00:00+00:00",
+    "concept": "fieldwork",
+    "path": "sites/2026-12-11T13-00Z-fieldwork/"
   }
 ]
