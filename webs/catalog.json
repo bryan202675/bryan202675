@@ -2035,5 +2035,26 @@
     "generated_at": "2026-12-11T13:00:00+00:00",
     "concept": "fieldwork",
     "path": "sites/2026-12-11T13-00Z-fieldwork/"
+  },
+  {
+    "edition": 292,
+    "slot": 99834,
+    "generated_at": "2026-12-11T18:00:00+00:00",
+    "concept": "meridian",
+    "path": "sites/2026-12-11T18-00Z-meridian/"
+  },
+  {
+    "edition": 293,
+    "slot": 99835,
+    "generated_at": "2026-12-11T23:00:00+00:00",
+    "concept": "northstar",
+    "path": "sites/2026-12-11T23-00Z-northstar/"
+  },
+  {
+    "edition": 294,
+    "slot": 99836,
+    "generated_at": "2026-12-12T04:00:00+00:00",
+    "concept": "form-studio",
+    "path": "sites/2026-12-12T04-00Z-form-studio/"
   }
 ]
