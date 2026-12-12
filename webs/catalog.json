@@ -2056,5 +2056,26 @@
     "generated_at": "2026-12-12T04:00:00+00:00",
     "concept": "form-studio",
     "path": "sites/2026-12-12T04-00Z-form-studio/"
+  },
+  {
+    "edition": 295,
+    "slot": 99837,
+    "generated_at": "2026-12-12T09:00:00+00:00",
+    "concept": "common-table",
+    "path": "sites/2026-12-12T09-00Z-common-table/"
+  },
+  {
+    "edition": 296,
+    "slot": 99838,
+    "generated_at": "2026-12-12T14:00:00+00:00",
+    "concept": "fieldwork",
+    "path": "sites/2026-12-12T14-00Z-fieldwork/"
+  },
+  {
+    "edition": 297,
+    "slot": 99839,
+    "generated_at": "2026-12-12T19:00:00+00:00",
+    "concept": "meridian",
+    "path": "sites/2026-12-12T19-00Z-meridian/"
   }
 ]
