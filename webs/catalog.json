@@ -2119,5 +2119,33 @@
     "generated_at": "2026-12-14T01:00:00+00:00",
     "concept": "northstar",
     "path": "sites/2026-12-14T01-00Z-northstar/"
+  },
+  {
+    "edition": 304,
+    "slot": 99846,
+    "generated_at": "2026-12-14T06:00:00+00:00",
+    "concept": "form-studio",
+    "path": "sites/2026-12-14T06-00Z-form-studio/"
+  },
+  {
+    "edition": 305,
+    "slot": 99847,
+    "generated_at": "2026-12-14T11:00:00+00:00",
+    "concept": "common-table",
+    "path": "sites/2026-12-14T11-00Z-common-table/"
+  },
+  {
+    "edition": 306,
+    "slot": 99848,
+    "generated_at": "2026-12-14T16:00:00+00:00",
+    "concept": "fieldwork",
+    "path": "sites/2026-12-14T16-00Z-fieldwork/"
+  },
+  {
+    "edition": 307,
+    "slot": 99849,
+    "generated_at": "2026-12-14T21:00:00+00:00",
+    "concept": "meridian",
+    "path": "sites/2026-12-14T21-00Z-meridian/"
   }
 ]
