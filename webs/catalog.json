@@ -2098,5 +2098,26 @@
     "generated_at": "2026-12-13T10:00:00+00:00",
     "concept": "common-table",
     "path": "sites/2026-12-13T10-00Z-common-table/"
+  },
+  {
+    "edition": 301,
+    "slot": 99843,
+    "generated_at": "2026-12-13T15:00:00+00:00",
+    "concept": "fieldwork",
+    "path": "sites/2026-12-13T15-00Z-fieldwork/"
+  },
+  {
+    "edition": 302,
+    "slot": 99844,
+    "generated_at": "2026-12-13T20:00:00+00:00",
+    "concept": "meridian",
+    "path": "sites/2026-12-13T20-00Z-meridian/"
+  },
+  {
+    "edition": 303,
+    "slot": 99845,
+    "generated_at": "2026-12-14T01:00:00+00:00",
+    "concept": "northstar",
+    "path": "sites/2026-12-14T01-00Z-northstar/"
   }
 ]
