@@ -2238,5 +2238,12 @@
     "generated_at": "2026-12-17T14:00:00+00:00",
     "concept": "common-table",
     "path": "sites/2026-12-17T14-00Z-common-table/"
+  },
+  {
+    "edition": 321,
+    "slot": 99863,
+    "generated_at": "2026-12-17T19:00:00+00:00",
+    "concept": "fieldwork",
+    "path": "sites/2026-12-17T19-00Z-fieldwork/"
   }
 ]
