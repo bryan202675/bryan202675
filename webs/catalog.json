@@ -2210,5 +2210,12 @@
     "generated_at": "2026-12-16T18:00:00+00:00",
     "concept": "fieldwork",
     "path": "sites/2026-12-16T18-00Z-fieldwork/"
+  },
+  {
+    "edition": 317,
+    "slot": 99859,
+    "generated_at": "2026-12-16T23:00:00+00:00",
+    "concept": "meridian",
+    "path": "sites/2026-12-16T23-00Z-meridian/"
   }
 ]
