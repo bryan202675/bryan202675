@@ -2301,5 +2301,12 @@
     "generated_at": "2026-12-19T11:00:00+00:00",
     "concept": "form-studio",
     "path": "sites/2026-12-19T11-00Z-form-studio/"
+  },
+  {
+    "edition": 330,
+    "slot": 99872,
+    "generated_at": "2026-12-19T16:00:00+00:00",
+    "concept": "common-table",
+    "path": "sites/2026-12-19T16-00Z-common-table/"
   }
 ]
