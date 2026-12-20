@@ -2336,5 +2336,12 @@
     "generated_at": "2026-12-20T12:00:00+00:00",
     "concept": "form-studio",
     "path": "sites/2026-12-20T12-00Z-form-studio/"
+  },
+  {
+    "edition": 335,
+    "slot": 99877,
+    "generated_at": "2026-12-20T17:00:00+00:00",
+    "concept": "common-table",
+    "path": "sites/2026-12-20T17-00Z-common-table/"
   }
 ]
