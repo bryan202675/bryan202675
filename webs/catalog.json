@@ -2392,5 +2392,19 @@
     "generated_at": "2026-12-22T04:00:00+00:00",
     "concept": "meridian",
     "path": "sites/2026-12-22T04-00Z-meridian/"
+  },
+  {
+    "edition": 343,
+    "slot": 99885,
+    "generated_at": "2026-12-22T09:00:00+00:00",
+    "concept": "northstar",
+    "path": "sites/2026-12-22T09-00Z-northstar/"
+  },
+  {
+    "edition": 344,
+    "slot": 99886,
+    "generated_at": "2026-12-22T14:00:00+00:00",
+    "concept": "form-studio",
+    "path": "sites/2026-12-22T14-00Z-form-studio/"
   }
 ]
