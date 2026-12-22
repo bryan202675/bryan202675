@@ -2371,5 +2371,19 @@
     "generated_at": "2026-12-21T13:00:00+00:00",
     "concept": "form-studio",
     "path": "sites/2026-12-21T13-00Z-form-studio/"
+  },
+  {
+    "edition": 340,
+    "slot": 99882,
+    "generated_at": "2026-12-21T18:00:00+00:00",
+    "concept": "common-table",
+    "path": "sites/2026-12-21T18-00Z-common-table/"
+  },
+  {
+    "edition": 341,
+    "slot": 99883,
+    "generated_at": "2026-12-21T23:00:00+00:00",
+    "concept": "fieldwork",
+    "path": "sites/2026-12-21T23-00Z-fieldwork/"
   }
 ]
