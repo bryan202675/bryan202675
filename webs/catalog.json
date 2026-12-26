@@ -2532,5 +2532,12 @@
     "generated_at": "2026-12-26T08:00:00+00:00",
     "concept": "meridian",
     "path": "sites/2026-12-26T08-00Z-meridian/"
+  },
+  {
+    "edition": 363,
+    "slot": 99905,
+    "generated_at": "2026-12-26T13:00:00+00:00",
+    "concept": "northstar",
+    "path": "sites/2026-12-26T13-00Z-northstar/"
   }
 ]
