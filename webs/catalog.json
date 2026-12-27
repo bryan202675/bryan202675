@@ -2560,5 +2560,19 @@
     "generated_at": "2026-12-27T04:00:00+00:00",
     "concept": "fieldwork",
     "path": "sites/2026-12-27T04-00Z-fieldwork/"
+  },
+  {
+    "edition": 367,
+    "slot": 99909,
+    "generated_at": "2026-12-27T09:00:00+00:00",
+    "concept": "meridian",
+    "path": "sites/2026-12-27T09-00Z-meridian/"
+  },
+  {
+    "edition": 368,
+    "slot": 99910,
+    "generated_at": "2026-12-27T14:00:00+00:00",
+    "concept": "northstar",
+    "path": "sites/2026-12-27T14-00Z-northstar/"
   }
 ]
