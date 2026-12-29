@@ -2609,5 +2609,19 @@
     "generated_at": "2026-12-28T15:00:00+00:00",
     "concept": "northstar",
     "path": "sites/2026-12-28T15-00Z-northstar/"
+  },
+  {
+    "edition": 374,
+    "slot": 99916,
+    "generated_at": "2026-12-28T20:00:00+00:00",
+    "concept": "form-studio",
+    "path": "sites/2026-12-28T20-00Z-form-studio/"
+  },
+  {
+    "edition": 375,
+    "slot": 99917,
+    "generated_at": "2026-12-29T01:00:00+00:00",
+    "concept": "common-table",
+    "path": "sites/2026-12-29T01-00Z-common-table/"
   }
 ]
